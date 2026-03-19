@@ -1,4 +1,4 @@
-# Generic Project Audit Prompt Sequence (Issue-Oriented)
+# Audit Prompt Sequence (Issue-Oriented)
 
 Use these prompts in order. Do not skip steps.
 
